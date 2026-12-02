@@ -354,7 +354,7 @@
   }
  },
  "https://doi.org/10.1080/14697688.2026.2749693": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "match": null
  },
  "https://doi.org/10.1080/14697688.2026.2749700": {
@@ -438,5 +438,9 @@
    "description": null,
    "title": "Riding a bubble: a study of market-timing trading strategies"
   }
+ },
+ "https://doi.org/10.1080/14697688.2026.2766250": {
+  "checked": "2026-12-02",
+  "match": null
  }
 }
