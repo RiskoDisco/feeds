@@ -90,15 +90,11 @@
   }
  },
  "https://doi.org/10.3905/jpm.2026.074": {
-  "checked": "2026-11-26",
-  "match": null
- },
- "https://doi.org/10.3905/jpm.2026.075": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://doi.org/10.3905/jpm.2026.076": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://doi.org/10.3905/jpm.2026.077": {
@@ -106,23 +102,23 @@
   "match": null
  },
  "https://doi.org/10.3905/jpm.2026.078": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://doi.org/10.3905/jpm.2026.079": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://doi.org/10.3905/jpm.2026.080": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://doi.org/10.3905/jpm.2026.081": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://doi.org/10.3905/jpm.2026.082": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://doi.org/10.3905/jpm.2026.083": {
@@ -158,7 +154,7 @@
   "match": null
  },
  "https://doi.org/10.3905/jpm.2026.088": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://doi.org/10.3905/jpm.2026.089": {
@@ -226,6 +222,10 @@
  },
  "https://doi.org/10.3905/jpm.2026.098": {
   "checked": "2026-12-02",
+  "match": null
+ },
+ "https://doi.org/10.3905/jpm.2026.099": {
+  "checked": "2026-12-04",
   "match": null
  }
 }

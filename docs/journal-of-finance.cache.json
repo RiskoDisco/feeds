@@ -465,5 +465,22 @@
    "description": "It is hard for private agents to produce money that circulates at par with no questions asked about its backing. Stablecoins—digital tokens designed to maintain a stable value—are the newest iteration of privately produced money. We study stablecoins to understand how privately produced money…",
    "title": "Making Money"
   }
+ },
+ "https://doi.org/10.1111/jofi.70107": {
+  "checked": "2026-12-04",
+  "match": {
+   "abstract": "We study time variation in the shape of the distribution of stock returns. In a global<br>sample covering 17 countries, returns are more left skewed and fat tailed during good<br>times than during bad times. This pattern creates pro-cyclical variation in conditional<br>tail risk, which is the risk of losing several conditional standard deviations of returns.<br>The variation in higher-order moments is hard to reconcile with the idea that disaster<br>risk is elevated in bad times, which is otherwise a basic premise of leading disaster-based<br>asset pricing models.",
+   "authors": [
+    "Niels Joachim Gormsen",
+    "Christian Skov Jensen"
+   ],
+   "title": "Higher-Moment Risk",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3069617"
+  },
+  "paper": {
+   "date": "2026-12-04T12:00:00+00:00",
+   "description": "We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing…",
+   "title": "Higher‐Moment Risk"
+  }
  }
 }
