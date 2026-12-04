@@ -5,6 +5,14 @@
 <link>https://www.risk.net/cutting-edge</link>
 <description>Risk.net Cutting Edge papers that have a free preprint on arXiv or SSRN</description>
 <item>
+<title>Two Adventures in Machine Learning (or what is left to PDEs)</title>
+<link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5937414</link>
+<guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5937414</guid>
+<description>Using neural network models to replace partial differential equation solvers</description>
+<content:encoded>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Andres Vargas Lugo Cantu, Patrick Kuppinger&lt;/p&gt;&lt;p&gt;&lt;a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5937414"&gt;SSRN page (free PDF download)&lt;/a&gt; · &lt;a href="https://www.risk.net/cutting-edge/7965283/two-adventures-in-machine-learning-or-what-is-left-to-pdes"&gt;Risk.net Cutting Edge&lt;/a&gt;&lt;/p&gt;</content:encoded>
+<pubDate>Fri, 04 Dec 2026 04:30:00 +0000</pubDate>
+</item>
+<item>
 <title>Hedge Portfolio Optimization with Sinkhorn-type Algorithms</title>
 <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5361681</link>
 <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5361681</guid>

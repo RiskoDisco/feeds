@@ -141,7 +141,7 @@
   }
  },
  "https://www.risk.net/cutting-edge/7963615/the-unreasonable-effectiveness-of-randomised-quasi-monte-carlo-in-finance": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://www.risk.net/cutting-edge/7963690/differential-machine-learning-with-a-difference": {
@@ -215,7 +215,7 @@
   }
  },
  "https://www.risk.net/cutting-edge/7964125/reconciling-p-and-q-calibration-with-path-dependent-volatility": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://www.risk.net/cutting-edge/7964165/beyond-the-black-box-interpretability-of-llms-in-finance": {
@@ -292,6 +292,23 @@
    "date": "2026-11-23T04:30:00+00:00",
    "description": "Algorithms are proposed to construct efficient hedge portfolios with complex greeks",
    "title": "Hedge portfolio optimisation with Sinkhorn-type algorithms"
+  }
+ },
+ "https://www.risk.net/cutting-edge/7965283/two-adventures-in-machine-learning-or-what-is-left-to-pdes": {
+  "checked": "2026-12-04",
+  "match": {
+   "abstract": "",
+   "authors": [
+    "Andres Vargas Lugo Cantu",
+    "Patrick Kuppinger"
+   ],
+   "title": "Two Adventures in Machine Learning (or what is left to PDEs)",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5937414"
+  },
+  "paper": {
+   "date": "2026-12-04T04:30:00+00:00",
+   "description": "Using neural network models to replace partial differential equation solvers",
+   "title": "Two adventures in machine learning (or what is left to PDEs)"
   }
  }
 }

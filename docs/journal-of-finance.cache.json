@@ -263,11 +263,11 @@
   }
  },
  "https://doi.org/10.1111/jofi.70090": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://doi.org/10.1111/jofi.70091": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-04",
   "match": null
  },
  "https://doi.org/10.1111/jofi.70092": {
@@ -442,6 +442,28 @@
    "date": "2026-11-30T12:00:00+00:00",
    "description": "We test whether targeted communication can reduce attention frictions that inhibit monetary policy transmission to the household sector. Analyzing a field experiment with 12,000 Irish households, we find that the most effective reminder letter and disclosure treatment increases refinancing by 76%,…",
    "title": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel"
+  }
+ },
+ "https://doi.org/10.1111/jofi.70104": {
+  "checked": "2026-12-04",
+  "match": null
+ },
+ "https://doi.org/10.1111/jofi.70105": {
+  "checked": "2026-12-04",
+  "match": {
+   "abstract": "It is hard for private agents to produce money that circulates at par with no questions asked about its backing. Stablecoins, digital tokens designed to maintain a stable value, are the newest iteration of privately produced money. We study stablecoins to understand how privately produced money develops a convenience yield. We document that most stablecoins have low—and often negative—convenience yields. We show that four forces help them command a larger convenience yield: aggregate factors, reputation, technology, and dollar demand. Coin-specific variation in these forces has become increasingly important, helping explain why some stablecoins gain wider adoption.",
+   "authors": [
+    "Gary B. Gorton",
+    "Chase P. Ross",
+    "Sharon Y. Ross"
+   ],
+   "title": "Making Money",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4021072"
+  },
+  "paper": {
+   "date": "2026-12-03T12:00:00+00:00",
+   "description": "It is hard for private agents to produce money that circulates at par with no questions asked about its backing. Stablecoins—digital tokens designed to maintain a stable value—are the newest iteration of privately produced money. We study stablecoins to understand how privately produced money…",
+   "title": "Making Money"
   }
  }
 }
