@@ -147,11 +147,11 @@
   }
  },
  "https://doi.org/10.1080/14697688.2026.2720658": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-05",
   "match": null
  },
  "https://doi.org/10.1080/14697688.2026.2721562": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-05",
   "match": null
  },
  "https://doi.org/10.1080/14697688.2026.2729190": {
@@ -209,7 +209,7 @@
   }
  },
  "https://doi.org/10.1080/14697688.2026.2733386": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-05",
   "match": null
  },
  "https://doi.org/10.1080/14697688.2026.2733398": {
@@ -250,7 +250,7 @@
   }
  },
  "https://doi.org/10.1080/14697688.2026.2740081": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-05",
   "match": null
  },
  "https://doi.org/10.1080/14697688.2026.2744185": {
@@ -374,6 +374,27 @@
    "title": "Learning to hedge swaptions"
   }
  },
+ "https://doi.org/10.1080/14697688.2026.2752887": {
+  "checked": "2026-12-05",
+  "match": {
+   "abstract": "",
+   "authors": [
+    "Adam Jones",
+    "Blanka Horvath",
+    "Christoph Reisinger",
+    "Ben Wood",
+    "Lianjun Bai",
+    "Amira Akkari"
+   ],
+   "title": "Ambiguity-Averse Deep Hedging with Feature Clustering",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5390563"
+  },
+  "paper": {
+   "date": "2026-12-03T12:00:00+00:00",
+   "description": null,
+   "title": "Ambiguity-averse deep hedging with feature clustering"
+  }
+ },
  "https://doi.org/10.1080/14697688.2026.2754255": {
   "checked": "2026-11-20",
   "match": {
@@ -419,7 +440,7 @@
   }
  },
  "https://doi.org/10.1080/14697688.2026.2757147": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "match": null
  },
  "https://doi.org/10.1080/14697688.2026.2757149": {
