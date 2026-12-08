@@ -97,10 +97,6 @@
   "checked": "2026-12-04",
   "match": null
  },
- "https://doi.org/10.3905/jpm.2026.077": {
-  "checked": "2026-12-05",
-  "match": null
- },
  "https://doi.org/10.3905/jpm.2026.078": {
   "checked": "2026-12-04",
   "match": null
@@ -226,6 +222,10 @@
  },
  "https://doi.org/10.3905/jpm.2026.099": {
   "checked": "2026-12-04",
+  "match": null
+ },
+ "https://doi.org/10.3905/jpm.2026.100": {
+  "checked": "2026-12-08",
   "match": null
  }
 }

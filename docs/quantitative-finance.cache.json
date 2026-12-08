@@ -150,10 +150,6 @@
   "checked": "2026-12-05",
   "match": null
  },
- "https://doi.org/10.1080/14697688.2026.2721562": {
-  "checked": "2026-12-05",
-  "match": null
- },
  "https://doi.org/10.1080/14697688.2026.2729190": {
   "checked": "2026-10-22",
   "match": {
@@ -458,6 +454,23 @@
    "date": "2026-11-17T12:00:00+00:00",
    "description": null,
    "title": "Riding a bubble: a study of market-timing trading strategies"
+  }
+ },
+ "https://doi.org/10.1080/14697688.2026.2764712": {
+  "checked": "2026-12-08",
+  "match": {
+   "abstract": "",
+   "authors": [
+    "Florian Bourgey",
+    "Jim Gatheral"
+   ],
+   "title": "The SSR under Quadratic Rough Heston",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5239929"
+  },
+  "paper": {
+   "date": "2026-12-08T12:00:00+00:00",
+   "description": null,
+   "title": "Quadratic rough Heston: SPX, VIX, and the SSR"
   }
  },
  "https://doi.org/10.1080/14697688.2026.2766250": {
