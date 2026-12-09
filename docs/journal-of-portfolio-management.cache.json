@@ -89,10 +89,6 @@
    "title": "A Responsive Variance and Covariance Matrix Forecaster for Multiple Horizons and Asset Classes"
   }
  },
- "https://doi.org/10.3905/jpm.2026.074": {
-  "checked": "2026-12-04",
-  "match": null
- },
  "https://doi.org/10.3905/jpm.2026.076": {
   "checked": "2026-12-04",
   "match": null
@@ -226,6 +222,10 @@
  },
  "https://doi.org/10.3905/jpm.2026.100": {
   "checked": "2026-12-08",
+  "match": null
+ },
+ "https://doi.org/10.3905/jpm.2026.101": {
+  "checked": "2026-12-09",
   "match": null
  }
 }

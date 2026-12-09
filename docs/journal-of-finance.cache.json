@@ -482,5 +482,22 @@
    "description": "We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing…",
    "title": "Higher‐Moment Risk"
   }
+ },
+ "https://doi.org/10.1111/jofi.70109": {
+  "checked": "2026-12-09",
+  "match": {
+   "abstract": "We document how variation in question format used to elicit beliefs of percentage changes, e.g. return expectations, influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report <i>differences</i> in means and volatilities irrespective of method. For <i>levels</i>, directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatiles. Our analysis highlights the validity and limitations of survey evidence for finance applications and helps researchers effectively design surveys and interpret their results.",
+   "authors": [
+    "Samuel M. Hartzmark",
+    "Abigail B. Sussman"
+   ],
+   "title": "Eliciting Expectations",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4780506"
+  },
+  "paper": {
+   "date": "2026-12-09T12:00:00+00:00",
+   "description": "We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report…",
+   "title": "Eliciting Expectations"
+  }
  }
 }
