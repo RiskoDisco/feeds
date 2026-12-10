@@ -444,6 +444,23 @@
    "title": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel"
   }
  },
+ "https://doi.org/10.1111/jofi.70103": {
+  "checked": "2026-12-10",
+  "match": {
+   "abstract": "We study how the availability of credit shapes adaptation to a climatic shock, specifically, the long 1950s US drought. We find that bank lending, net immigration, and population growth decline sharply in drought exposed areas with limited initial access to bank finance. In contrast, agricultural investment and long-run productivity increase more in drought-exposed areas when they have access to bank finance, even allowing some of these areas to leapfrog otherwise similar areas in the subsequent decades. We also find unequal access to finance can drive migration from drought-hit finance-poor communities to finance-rich communities. These results suggest that broadening access to finance can enable communities to adapt to large adverse climatic shocks and reduce emigration.",
+   "authors": [
+    "Raghuram G. Rajan",
+    "Rodney Ramcharan"
+   ],
+   "title": "Finance and Climate Resilience: Evidence from the long 1950s US Drought",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4480150"
+  },
+  "paper": {
+   "date": "2026-12-09T12:00:00+00:00",
+   "description": "The local availability of credit shaped whether, and how, farmers adapted to the long 1950s drought in the United States. Investment in irrigation increased substantially more in drought‐exposed areas with greater access to bank finance. Overall, these areas suffered significantly less population…",
+   "title": "Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought"
+  }
+ },
  "https://doi.org/10.1111/jofi.70104": {
   "checked": "2026-12-04",
   "match": null
@@ -481,6 +498,24 @@
    "date": "2026-12-04T12:00:00+00:00",
    "description": "We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing…",
    "title": "Higher‐Moment Risk"
+  }
+ },
+ "https://doi.org/10.1111/jofi.70108": {
+  "checked": "2026-12-10",
+  "match": {
+   "abstract": "<div> Using rich hand-collected data, we examine how firms use carbon offset credits issued&nbsp;<span>by third-party developers to claim emission reductions. Guided by a conceptual framework,&nbsp;</span><span>we show that following an exogenous ESG rating downgrade, firms facing greater&nbsp;</span><span>internal abatement costs, including those with lower emissions, retire more carbon&nbsp;</span><span>offsets rather than decarbonize in-house. Firms that lack climate-related governance&nbsp;</span><span>mechanisms or face limited external scrutiny of climate claims strategically retire larger&nbsp;</span><span>quantities of low-quality, inexpensive offsets. Our findings are consistent with offsets&nbsp;</span><span>being used to outsource transition efforts as well as with the strategic use of offsets for&nbsp;</span><span>“transition-washing” purposes.</span> </div>",
+   "authors": [
+    "Sehoon Kim",
+    "Tao Li",
+    "Yanbin Wu"
+   ],
+   "title": "Carbon Offsets: Decarbonization or Transition-Washing?",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4762799"
+  },
+  "paper": {
+   "date": "2026-12-10T12:00:00+00:00",
+   "description": "Using rich hand‐collected data, we examine how firms use carbon offset credits issued by third‐party developers to claim emission reductions. Guided by a conceptual framework, we show that following an exogenous ESG rating downgrade, firms facing greater internal abatement costs, including those…",
+   "title": "Carbon Offsets: Decarbonization or Transition‐Washing?"
   }
  },
  "https://doi.org/10.1111/jofi.70109": {
