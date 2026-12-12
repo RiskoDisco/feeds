@@ -266,10 +266,6 @@
   "checked": "2026-12-11",
   "match": null
  },
- "https://doi.org/10.1111/jofi.70091": {
-  "checked": "2026-12-11",
-  "match": null
- },
  "https://doi.org/10.1111/jofi.70092": {
   "checked": "2026-10-22",
   "match": {
@@ -422,6 +418,23 @@
    "date": "2026-10-29T12:00:00+00:00",
    "description": "Experimental asset markets provide a controlled approach to studying financial markets. We attempt to replicate 17 key results from four prominent studies, collecting new data from 166 markets with 1,544 participants. Only three of the 14 original results reported as statistically significant were…",
    "title": "Do Experimental Asset Market Results Replicate? High‐Powered Preregistered Replications of 17 Key Results"
+  }
+ },
+ "https://doi.org/10.1111/jofi.70101": {
+  "checked": "2026-12-12",
+  "match": {
+   "abstract": "",
+   "authors": [
+    "Caio Almeida",
+    "Gustavo Freire"
+   ],
+   "title": "Demand in the Option Market and the Pricing Kernel",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4314173"
+  },
+  "paper": {
+   "date": "2026-12-12T12:00:00+00:00",
+   "description": "We show that net demand in the S&P 500 option market is fundamental to explain empirical puzzles related to the pricing kernel and its shape. When public investors (nonmarket makers) are exposed to variance risk by net‐selling options, the pricing kernel is U‐shaped, expected option returns are…",
+   "title": "Demand in the Option Market and the Pricing Kernel"
   }
  },
  "https://doi.org/10.1111/jofi.70102": {
