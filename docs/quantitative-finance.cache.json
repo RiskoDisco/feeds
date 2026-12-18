@@ -526,5 +526,27 @@
    "description": null,
    "title": "Arithmetic models for commodity futures, vanilla, and calendar spread options"
   }
+ },
+ "https://doi.org/10.1080/14697688.2026.2770735": {
+  "checked": "2026-12-18",
+  "match": null
+ },
+ "https://doi.org/10.1080/14697688.2026.2770739": {
+  "checked": "2026-12-18",
+  "match": {
+   "abstract": "",
+   "authors": [
+    "Ryuichi Yamamoto",
+    "XIN FANG",
+    "Yukihiko Funaki"
+   ],
+   "title": "Opening Call Auction Designs and Price Manipulation for Price Discovery: An Experimental Study",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5120224"
+  },
+  "paper": {
+   "date": "2026-12-18T12:00:00+00:00",
+   "description": null,
+   "title": "Opening call auction designs and price manipulation for price discovery: an experimental study"
+  }
  }
 }
