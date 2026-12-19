@@ -89,10 +89,6 @@
    "title": "A Responsive Variance and Covariance Matrix Forecaster for Multiple Horizons and Asset Classes"
   }
  },
- "https://doi.org/10.3905/jpm.2026.079": {
-  "checked": "2026-12-18",
-  "match": null
- },
  "https://doi.org/10.3905/jpm.2026.080": {
   "checked": "2026-12-18",
   "match": null
@@ -227,5 +223,21 @@
  "https://doi.org/10.3905/jpm.2026.104": {
   "checked": "2026-12-16",
   "match": null
+ },
+ "https://doi.org/10.3905/jpm.2026.105": {
+  "checked": "2026-12-19",
+  "match": {
+   "abstract": "<p><span>Investors increasingly judge portfolios by how much they lag ex‑post winners rather than by absolute Sharpe ratios, turning missed opportunities into a first‑order driver of dissatisfaction. This paper addresses the resulting gap between regret‑based evaluation and traditional risk models that manage the dispersion of portfolio returns instead of the dispersion of regret. We develop a Mean–MAD Regret framework that treats regret—not returns—as the primary object of risk management. The model defines period‑by‑period regret as the shortfall between </span><span>a dynamic benchmark and portfolio returns</span><span>, and then minimizes a Mean Absolute Deviation objective on this regret series using a single parameter to govern the trade‑off between average regret and regret dispersion.</span></p> <p><span>In a diversified multi‑asset universe of equities, fixed income, commodities and real assets, regret‑based portfolios with low to moderate dispersion aversion </span><span>deliver higher compound returns and competitive or superior risk-adjusted performance relative to standard diversification heuristics and risk-based strategies, at the cost of greater concentration and drawdown risk</span><span>. The main contribution is to provide an operational way to manage the level and volatility of opportunity cost relative to a dynamic benchmark, offering institutional investors a transparent tool to align portfolio construction with how performance is actually assessed.</span></p>",
+   "authors": [
+    "Mario Bajo Traver"
+   ],
+   "title": "Regret-Based Portfolio Allocation: Minimizing Opportunity Cost and Its Dispersion",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6322898"
+  },
+  "paper": {
+   "date": "2026-12-18T12:00:00+00:00",
+   "description": null,
+   "title": "Regret-Based Portfolio Allocation: Minimizing Opportunity Cost and Its Dispersion"
+  }
  }
 }
