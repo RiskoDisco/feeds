@@ -547,5 +547,21 @@
    "description": "We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report…",
    "title": "Eliciting Expectations"
   }
+ },
+ "https://doi.org/10.1111/jofi.70111": {
+  "checked": "2026-12-22",
+  "match": {
+   "abstract": "<div> Financial institutions facilitate access to financing not only by providing funding, but also&nbsp;<span>by acting as monitors of securities issuers. When an issuer’s default damages the reputation of </span><span>its monitor, contagion may spread to other securities sharing the same monitor. This paper empirically&nbsp;</span><span>documents that shared monitors can be an important source of contagion. Exploiting&nbsp;</span><span>features of early sovereign bond markets (where underwriters acted as monitors of sovereigns)&nbsp;</span><span>and new bond-level data on defaults and prices, I find significant contagion: there is an additional&nbsp;</span><span>43% pass-through of a defaulting bond’s price decline to non-defaulting bonds when&nbsp;</span><span>sharing an underwriter.</span> </div>",
+   "authors": [
+    "Sasha Indarte"
+   ],
+   "title": "<div> Bad News Bankers: Evidence from Pre-1914 Sovereign&nbsp;<span>Debt Markets on Monitor Reputation and Contagion</span> </div>",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2931821"
+  },
+  "paper": {
+   "date": "2026-12-21T12:00:00+00:00",
+   "description": "Financial institutions facilitate access to financing not only by providing funding, but also by acting as monitors of securities issuers. When an issuer's default damages the reputation of its monitor, contagion may spread to other securities sharing the same monitor. This paper empirically…",
+   "title": "Bad News Bankers: Evidence from Pre‐1914 Sovereign Debt Markets on Monitor Reputation and Contagion"
+  }
  }
 }
