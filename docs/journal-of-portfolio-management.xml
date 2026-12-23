@@ -5,6 +5,13 @@
 <link>https://www.pm-research.com/content/iijpormgmt</link>
 <description>Journal of Portfolio Management articles that have a free preprint on SSRN or arXiv</description>
 <item>
+<title>The Multiverse Across Asset Classes: Design Uncertainty in Asset Allocations</title>
+<link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5919042</link>
+<guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5919042</guid>
+<content:encoded>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Arnaud Battistella, Jean-Charles Bertrand, Guillaume Coqueret, Nicholas McLoughlin&lt;/p&gt;&lt;p&gt;This paper documents the performance sensitivity of asset allocation methods with respect to design choices in the backtests. Endowed with five asset classes, we document the variations in Sharpe ratio of strategies with alternative (i) utility functions, (ii) signal-generating algorithms, (iii) sample periods, (iv) rebalancing frequency and (v) leeway with respect to a given benchmark, i.e, tracking error constraints. Our results show that while risk aversion does not impact risk-adjusted performance much (risk and return vary together), all other options can either significantly boost or deteriorate Sharpe ratios, especially signal source and inception date. Standard machine learning predictions nevertheless appear to deliver superior performance in a large majority of empirical designs.&lt;/p&gt;&lt;p&gt;&lt;a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5919042"&gt;SSRN page (free PDF download)&lt;/a&gt; · &lt;a href="https://doi.org/10.3905/jpm.2026.106"&gt;Journal of Portfolio Management&lt;/a&gt;&lt;/p&gt;</content:encoded>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Regret-Based Portfolio Allocation: Minimizing Opportunity Cost and Its Dispersion</title>
 <link>https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6322898</link>
 <guid isPermaLink="true">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6322898</guid>

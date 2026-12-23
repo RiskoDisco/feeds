@@ -93,10 +93,6 @@
   "checked": "2026-12-18",
   "match": null
  },
- "https://doi.org/10.3905/jpm.2026.082": {
-  "checked": "2026-12-18",
-  "match": null
- },
  "https://doi.org/10.3905/jpm.2026.083": {
   "checked": "2026-12-23",
   "match": null
@@ -234,6 +230,25 @@
    "date": "2026-12-18T12:00:00+00:00",
    "description": null,
    "title": "Regret-Based Portfolio Allocation: Minimizing Opportunity Cost and Its Dispersion"
+  }
+ },
+ "https://doi.org/10.3905/jpm.2026.106": {
+  "checked": "2026-12-23",
+  "match": {
+   "abstract": "This paper documents the performance sensitivity of asset allocation methods with respect to design choices in the backtests. Endowed with five asset classes, we document the variations in Sharpe ratio of strategies with alternative (i) utility functions, (ii) signal-generating algorithms, (iii) sample periods, (iv) rebalancing frequency and (v) leeway with respect to a given benchmark, i.e, tracking error constraints. Our results show that while risk aversion does not impact risk-adjusted performance much (risk and return vary together), all other options can either significantly boost or deteriorate Sharpe ratios, especially signal source and inception date. Standard machine learning predictions nevertheless appear to deliver superior performance in a large majority of empirical designs.",
+   "authors": [
+    "Arnaud Battistella",
+    "Jean-Charles Bertrand",
+    "Guillaume Coqueret",
+    "Nicholas McLoughlin"
+   ],
+   "title": "The Multiverse Across Asset Classes: Design Uncertainty in Asset Allocations",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5919042"
+  },
+  "paper": {
+   "date": "2026-12-23T12:00:00+00:00",
+   "description": null,
+   "title": "Inside Schrödinger’s Box: The Multiverse of Multi-Asset Backtesting"
   }
  },
  "https://doi.org/10.3905/jpm.2026.107": {
