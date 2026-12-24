@@ -89,14 +89,6 @@
    "title": "A Responsive Variance and Covariance Matrix Forecaster for Multiple Horizons and Asset Classes"
   }
  },
- "https://doi.org/10.3905/jpm.2026.081": {
-  "checked": "2026-12-18",
-  "match": null
- },
- "https://doi.org/10.3905/jpm.2026.083": {
-  "checked": "2026-12-23",
-  "match": null
- },
  "https://doi.org/10.3905/jpm.2026.084": {
   "checked": "2026-10-30",
   "match": {
@@ -254,5 +246,42 @@
  "https://doi.org/10.3905/jpm.2026.107": {
   "checked": "2026-12-22",
   "match": null
+ },
+ "https://doi.org/10.3905/jpm.2026.108": {
+  "checked": "2026-12-24",
+  "match": {
+   "abstract": "Capital market assumptions (CMAs) provide key inputs for strategic asset allocation, yet the methodologies most commonly used in institutional practice---building-block decompositions of the Grinold-Kroner type and qualitative factor mappings---share two structural weaknesses that affect every SAA decision they inform. First, they produce asset-level expected returns that are inconsistent with the factor structure of the risk model used in mean-variance optimization. Second, they require long history to reduce estimation error. <br> <div> We develop the Multi-Asset Tradable Factors framework for CMA estimation, termed MATF-CMA, which addresses both weaknesses by construction. Each asset's expected return is constructed as the product of asset factor loadings estimated by Hierarchical Clustering Group Lasso (HCGL) and the vector of risk premia for nine tradable factors including Equity, Rates, Credit, Carry, Inflation, Commodities, Private Equity, Rates Volatility, and FX. The same loading matrix enters the covariance model, ensuring alpha-beta consistency. Architecturally, MATF-CMA is a forward-looking, valuation-aware alternative to Black-Litterman architecture: it retains the three-pillar structure - structural prior, view mechanism, risk-model coherence - but replaces the market-cap-derived equilibrium prior with a factor-decomposition prior derived from market-observable risk premia.&nbsp; </div>As a secondary contribution, we introduce a model-independent diagnostic for measuring alpha-beta consistency violation under any CMA construction against any factor or covariance risk model.",
+   "authors": [
+    "Artur Sepp",
+    "Emilie H. Hansen",
+    "Mika Kastenholz"
+   ],
+   "title": "Capital Market Assumptions And Strategic Asset Allocation Using Multi Asset Tradable Factors",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6785958"
+  },
+  "paper": {
+   "date": "2026-12-24T12:00:00+00:00",
+   "description": null,
+   "title": "Capital Market Assumptions and Strategic Asset Allocation Using Multi-Asset Tradable Factors"
+  }
+ },
+ "https://doi.org/10.3905/jpm.2026.109": {
+  "checked": "2026-12-24",
+  "match": {
+   "abstract": "Recent studies suggest that investor emotions might cause securities to be mispriced. We build an investment strategy around the mispricing opportunities identified in two papers that have examined how emotions influence investor reaction to earnings announcements. This strategy proves to be highly profitable, even after taking account of the transactions costs and risks associated with implementation. Our findings provide interesting insights into how emotions influence investor decisions and asset pricing through time, and how any resulting mispricings might be exploited.",
+   "authors": [
+    "Ron Bird",
+    "David R. Gallagher",
+    "Ahmed Khan",
+    "Danny Yeung"
+   ],
+   "title": "Investment Opportunities Offered by Investor Emotions",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4483854"
+  },
+  "paper": {
+   "date": "2026-12-24T12:00:00+00:00",
+   "description": null,
+   "title": "Investment Opportunities Offered by Investor Emotions"
+  }
  }
 }

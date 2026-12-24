@@ -262,10 +262,6 @@
    "title": "Generative AI and Firm Values"
   }
  },
- "https://doi.org/10.1111/jofi.70090": {
-  "checked": "2026-12-18",
-  "match": null
- },
  "https://doi.org/10.1111/jofi.70092": {
   "checked": "2026-10-22",
   "match": {
@@ -562,6 +558,24 @@
    "date": "2026-12-21T12:00:00+00:00",
    "description": "Financial institutions facilitate access to financing not only by providing funding, but also by acting as monitors of securities issuers. When an issuer's default damages the reputation of its monitor, contagion may spread to other securities sharing the same monitor. This paper empirically…",
    "title": "Bad News Bankers: Evidence from Pre‐1914 Sovereign Debt Markets on Monitor Reputation and Contagion"
+  }
+ },
+ "https://doi.org/10.1111/jofi.70112": {
+  "checked": "2026-12-24",
+  "match": {
+   "abstract": "<p>We provide a local-in-time approach, relying on Edgeworth-like expansions of the&nbsp;<span>log-return characteristic function, which is explicitly suited to price ultra-short-tenor&nbsp;</span><span>options. The expansions yield skewness and kurtosis adjustments which depend on the&nbsp;</span><span>underlying non-affine return characteristics in closed form. We document significant&nbsp;</span><span>improvements in the pricing and hedging of zero days-to-expiry (0DTE) options as&nbsp;</span><span>compared to state-of-the-art models. By estimating structurally 0DTE-based return&nbsp;</span><span>and variance risk premia, we also offer suggestive evidence of nearly instantaneous&nbsp;</span><span>predictability.</span></p>",
+   "authors": [
+    "Federico M. Bandi",
+    "Nicola Fusari",
+    "Roberto Renò"
+   ],
+   "title": "0DTE Option Pricing",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4503344"
+  },
+  "paper": {
+   "date": "2026-12-23T12:00:00+00:00",
+   "description": "We provide a local‐in‐time pricing approach, relying on Edgeworth‐like expansions of the return characteristic function, explicitly suited to value ultra‐short‐tenor options. The expansions yield skewness and kurtosis adjustments that depend on the underlying nonaffine return characteristics in…",
+   "title": "0DTE Option Pricing"
   }
  }
 }
